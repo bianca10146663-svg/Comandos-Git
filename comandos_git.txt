@@ -1,0 +1,4 @@
+git init-iniciar repositório
+git add-adicionar na área de rastreio
+git status-mostrar se o arquivo está na área de rastreio
+git commit-m""-para fazer um comentário
